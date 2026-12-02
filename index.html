@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sky Cast</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1 class="app-name">Sky Cast</h1>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#today" class="nav-item active" data-page="today">Today</a>
+        <a href="#forecast" class="nav-item" data-page="forecast">Forecast</a>
+        <a href="#radar" class="nav-item" data-page="radar">Radar</a>
+        <a href="#news" class="nav-item" data-page="news">News</a>
+        <a href="#air-quality" class="nav-item" data-page="air-quality">Air Quality</a>
+        <a href="#sun-moon" class="nav-item" data-page="sun-moon">Sun & Moon</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Search Bar -->
+      <div class="search-bar">
+        <input type="text" class="search-input" placeholder="Search location...">
+        <button class="search-button">Search</button>
+      </div>
+
+      <!-- Location Header -->
+      <header class="location-header">
+        <h2 class="location-name">Delhi, India</h2>
+        <p class="current-date">Thursday, October 8, 2026</p>
+      </header>
+
+      <!-- Today -->
+      <div class="page active" id="page-today">
+        <section class="weather-card">
+          <div class="weather-main">
+            <div class="weather-icon">☁</div>
+            <div class="temperature">32°C</div>
+            <div class="condition">Partly Cloudy</div>
+          </div>
+          <div class="weather-details">
+            <div class="detail-row">
+              <span class="detail-label">Feels Like</span>
+              <span class="detail-value">35°C</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Humidity</span>
+              <span class="detail-value">58%</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Wind</span>
+              <span class="detail-value">12 km/h</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Pressure</span>
+              <span class="detail-value">1008 hPa</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Visibility</span>
+              <span class="detail-value">10 km</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">UV Index</span>
+              <span class="detail-value">6</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="forecast-section">
+          <h3 class="section-title">Hourly Forecast</h3>
+          <div class="hourly-forecast">
+            <div class="hourly-item">
+              <span class="hour-time">Now</span>
+              <span class="hour-icon">☁</span>
+              <span class="hour-temp">32°</span>
+            </div>
+            <div class="hourly-item">
+              <span class="hour-time">1 PM</span>
+              <span class="hour-icon">☀</span>
+              <span class="hour-temp">33°</span>
+            </div>
+            <div class="hourly-item">
+              <span class="hour-time">2 PM</span>
+              <span class="hour-icon">☀</span>
+              <span class="hour-temp">34°</span>
+            </div>
+            <div class="hourly-item">
+              <span class="hour-time">3 PM</span>
+              <span class="hour-icon">☁</span>
+              <span class="hour-temp">33°</span>
+            </div>
+            <div class="hourly-item">
+              <span class="hour-time">4 PM</span>
+              <span class="hour-icon">☁</span>
+              <span class="hour-temp">32°</span>
+            </div>
+            <div class="hourly-item">
+              <span class="hour-time">5 PM</span>
+              <span class="hour-icon">⛅</span>
+              <span class="hour-temp">30°</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="news-section">
+          <h3 class="section-title">Weather News</h3>
+          <div class="news-item">
+            <div class="news-content">
+              <h4 class="news-title">Mild Weather Expected This Week</h4>
+              <p class="news-time">2 hours ago</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Forecast -->
+      <div class="page" id="page-forecast">
+        <section class="forecast-section">
+          <h3 class="section-title">7-Day Forecast</h3>
+          <div class="daily-forecast">
+            <div class="forecast-card">
+              <div class="forecast-day">Today</div>
+              <div class="forecast-icon">☁</div>
+              <div class="forecast-temps">
+                <span class="temp-high">32°</span>
+                <span class="temp-low">24°</span>
+              </div>
+              <div class="forecast-condition">Partly Cloudy</div>
+              <div class="forecast-rain">20%</div>
+            </div>
+
+            <div class="forecast-card">
+              <div class="forecast-day">Friday</div>
+              <div class="forecast-icon">☀</div>
+              <div class="forecast-temps">
+                <span class="temp-high">33°</span>
+                <span class="temp-low">25°</span>
+              </div>
+              <div class="forecast-condition">Sunny</div>
+              <div class="forecast-rain">0%</div>
+            </div>
+
+            <div class="forecast-card">
+              <div class="forecast-day">Saturday</div>
+              <div class="forecast-icon">☁</div>
+              <div class="forecast-temps">
+                <span class="temp-high">31°</span>
+                <span class="temp-low">23°</span>
+              </div>
+              <div class="forecast-condition">Partly Cloudy</div>
+              <div class="forecast-rain">15%</div>
+            </div>
+
+            <div class="forecast-card">
+              <div class="forecast-day">Sunday</div>
+              <div class="forecast-icon">🌧</div>
+              <div class="forecast-temps">
+                <span class="temp-high">28°</span>
+                <span class="temp-low">22°</span>
+              </div>
+              <div class="forecast-condition">Rainy</div>
+              <div class="forecast-rain">80%</div>
+            </div>
+
+            <div class="forecast-card">
+              <div class="forecast-day">Monday</div>
+              <div class="forecast-icon">⛈</div>
+              <div class="forecast-temps">
+                <span class="temp-high">27°</span>
+                <span class="temp-low">21°</span>
+              </div>
+              <div class="forecast-condition">Thunderstorm</div>
+              <div class="forecast-rain">90%</div>
+            </div>
+
+            <div class="forecast-card">
+              <div class="forecast-day">Tuesday</div>
+              <div class="forecast-icon">☀</div>
+              <div class="forecast-temps">
+                <span class="temp-high">32°</span>
+                <span class="temp-low">24°</span>
+              </div>
+              <div class="forecast-condition">Sunny</div>
+              <div class="forecast-rain">5%</div>
+            </div>
+
+            <div class="forecast-card">
+              <div class="forecast-day">Wednesday</div>
+              <div class="forecast-icon">⛅</div>
+              <div class="forecast-temps">
+                <span class="temp-high">30°</span>
+                <span class="temp-low">23°</span>
+              </div>
+              <div class="forecast-condition">Mostly Sunny</div>
+              <div class="forecast-rain">10%</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="hourly-section">
+          <h3 class="section-title">Hourly Forecast</h3>
+          <div class="hourly-forecast">
+            <div class="hourly-item">
+              <span class="hour-time">Now</span>
+              <span class="hour-icon">☁</span>
+              <span class="hour-temp">32°</span>
+            </div>
+            <div class="hourly-item">
+              <span class="hour-time">1 PM</span>
+              <span class="hour-icon">☀</span>
+              <span class="hour-temp">33°</span>
+            </div>
+            <div class="hourly-item">
+              <span class="hour-time">2 PM</span>
+              <span class="hour-icon">☀</span>
+              <span class="hour-temp">34°</span>
+            </div>
+            <div class="hourly-item">
+              <span class="hour-time">3 PM</span>
+              <span class="hour-icon">☁</span>
+              <span class="hour-temp">33°</span>
+            </div>
+            <div class="hourly-item">
+              <span class="hour-time">4 PM</span>
+              <span class="hour-icon">☁</span>
+              <span class="hour-temp">32°</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Radar -->
+      <div class="page" id="page-radar">
+        <section class="radar-section">
+          <h3 class="section-title">Weather Radar</h3>
+          <div class="radar-map">
+            <div class="radar-placeholder">
+              <p>Radar Map Placeholder</p>
+              <p class="radar-note">Interactive weather radar would appear here</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="legend-section">
+          <h3 class="section-title">Intensity Legend</h3>
+          <div class="legend-bar">
+            <div class="legend-item">
+              <div class="legend-color light"></div>
+              <span class="legend-label">Light</span>
+            </div>
+            <div class="legend-item">
+              <div class="legend-color moderate"></div>
+              <span class="legend-label">Moderate</span>
+            </div>
+            <div class="legend-item">
+              <div class="legend-color heavy"></div>
+              <span class="legend-label">Heavy</span>
+            </div>
+            <div class="legend-item">
+              <div class="legend-color severe"></div>
+              <span class="legend-label">Severe</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="nearby-section">
+          <h3 class="section-title">Nearby Conditions</h3>
+          <div class="nearby-grid">
+            <div class="nearby-card">
+              <h4 class="nearby-city">Mumbai</h4>
+              <p class="nearby-temp">29°C</p>
+              <p class="nearby-condition">Rainy</p>
+            </div>
+            <div class="nearby-card">
+              <h4 class="nearby-city">Jaipur</h4>
+              <p class="nearby-temp">35°C</p>
+              <p class="nearby-condition">Sunny</p>
+            </div>
+            <div class="nearby-card">
+              <h4 class="nearby-city">Lucknow</h4>
+              <p class="nearby-temp">31°C</p>
+              <p class="nearby-condition">Cloudy</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- News -->
+      <div class="page" id="page-news">
+        <section class="news-section">
+          <h3 class="section-title">Weather News & Shorts</h3>
+
+          <div class="news-item">
+            <div class="news-content">
+              <h4 class="news-title">Mild Weather Expected This Week</h4>
+              <p class="news-time">2 hours ago</p>
+            </div>
+          </div>
+
+          <div class="news-item">
+            <div class="news-content">
+              <h4 class="news-title">Monsoon Alert Issued for Coastal Areas</h4>
+              <p class="news-time">5 hours ago</p>
+            </div>
+          </div>
+
+          <div class="news-item">
+            <div class="news-content">
+              <h4 class="news-title">Heat Wave Warning in Northern Regions</h4>
+              <p class="news-time">8 hours ago</p>
+            </div>
+          </div>
+
+          <div class="news-item">
+            <div class="news-content">
+              <h4 class="news-title">Early Snowfall Reported in Mountains</h4>
+              <p class="news-time">12 hours ago</p>
+            </div>
+          </div>
+
+          <div class="news-item">
+            <div class="news-content">
+              <h4 class="news-title">Cyclone Watch Updated by Weather Department</h4>
+              <p class="news-time">1 day ago</p>
+            </div>
+          </div>
+
+          <div class="news-item">
+            <div class="news-content">
+              <h4 class="news-title">Temperature Drop Expected Next Week</h4>
+              <p class="news-time">2 days ago</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Air Quality -->
+      <div class="page" id="page-air-quality">
+        <section class="aqi-section">
+          <h3 class="section-title">Air Quality Index</h3>
+          <div class="aqi-card">
+            <div class="aqi-circle">
+              <div class="aqi-value">156</div>
+              <div class="aqi-label">AQI</div>
+            </div>
+            <div class="aqi-status">
+              <h4>Unhealthy</h4>
+              <p>Sensitive groups should reduce prolonged outdoor exertion</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="pollutants-section">
+          <h3 class="section-title">Pollutant Levels</h3>
+          <div class="pollutant-grid">
+            <div class="pollutant-card">
+              <h4 class="pollutant-name">PM2.5</h4>
+              <div class="pollutant-value">85 µg/m³</div>
+              <div class="pollutant-status moderate">Moderate</div>
+            </div>
+            <div class="pollutant-card">
+              <h4 class="pollutant-name">PM10</h4>
+              <div class="pollutant-value">120 µg/m³</div>
+              <div class="pollutant-status high">High</div>
+            </div>
+            <div class="pollutant-card">
+              <h4 class="pollutant-name">O₃</h4>
+              <div class="pollutant-value">45 ppb</div>
+              <div class="pollutant-status good">Good</div>
+            </div>
+            <div class="pollutant-card">
+              <h4 class="pollutant-name">NO₂</h4>
+              <div class="pollutant-value">35 ppb</div>
+              <div class="pollutant-status good">Good</div>
+            </div>
+            <div class="pollutant-card">
+              <h4 class="pollutant-name">SO₂</h4>
+              <div class="pollutant-value">15 ppb</div>
+              <div class="pollutant-status good">Good</div>
+            </div>
+            <div class="pollutant-card">
+              <h4 class="pollutant-name">CO</h4>
+              <div class="pollutant-value">1.2 ppm</div>
+              <div class="pollutant-status good">Good</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="scale-section">
+          <h3 class="section-title">AQI Scale</h3>
+          <div class="scale-bar">
+            <div class="scale-item good">
+              <span class="scale-label">0-50</span>
+              <span class="scale-name">Good</span>
+            </div>
+            <div class="scale-item moderate">
+              <span class="scale-label">51-100</span>
+              <span class="scale-name">Moderate</span>
+            </div>
+            <div class="scale-item unhealthy-sensitive">
+              <span class="scale-label">101-150</span>
+              <span class="scale-name">Unhealthy for Sensitive</span>
+            </div>
+            <div class="scale-item unhealthy">
+              <span class="scale-label">151-200</span>
+              <span class="scale-name">Unhealthy</span>
+            </div>
+            <div class="scale-item very-unhealthy">
+              <span class="scale-label">201-300</span>
+              <span class="scale-name">Very Unhealthy</span>
+            </div>
+            <div class="scale-item hazardous">
+              <span class="scale-label">301+</span>
+              <span class="scale-name">Hazardous</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="recommendations-section">
+          <h3 class="section-title">Health Recommendations</h3>
+          <div class="recommendation-card">
+            <h4 class="rec-title">Wear a Mask</h4>
+            <p class="rec-text">Use N95 masks when outdoors to reduce exposure to pollutants</p>
+          </div>
+          <div class="recommendation-card">
+            <h4 class="rec-title">Stay Indoors</h4>
+            <p class="rec-text">Limit outdoor activities, especially during peak pollution hours</p>
+          </div>
+          <div class="recommendation-card">
+            <h4 class="rec-title">Keep Windows Closed</h4>
+            <p class="rec-text">Close windows to prevent outdoor air from entering your home</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- Sun & Moon -->
+      <div class="page" id="page-sun-moon">
+        <section class="sun-section">
+          <h3 class="section-title">Sun</h3>
+          <div class="sun-card">
+            <div class="sun-details">
+              <div class="sun-detail">
+                <span class="detail-label">Sunrise</span>
+                <span class="detail-value">6:15 AM</span>
+              </div>
+              <div class="sun-detail">
+                <span class="detail-label">Sunset</span>
+                <span class="detail-value">6:30 PM</span>
+              </div>
+              <div class="sun-detail">
+                <span class="detail-label">Day Length</span>
+                <span class="detail-value">12h 15m</span>
+              </div>
+              <div class="sun-detail">
+                <span class="detail-label">Solar Noon</span>
+                <span class="detail-value">12:22 PM</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="moon-section">
+          <h3 class="section-title">Moon</h3>
+          <div class="moon-card">
+            <div class="moon-phase">
+              <span class="phase-name">Full Moon</span>
+              <span class="phase-date">October 8, 2026</span>
+            </div>
+            <div class="moon-details">
+              <div class="moon-detail">
+                <span class="detail-label">Moonrise</span>
+                <span class="detail-value">7:45 PM</span>
+              </div>
+              <div class="moon-detail">
+                <span class="detail-label">Moonset</span>
+                <span class="detail-value">7:30 AM</span>
+              </div>
+              <div class="moon-detail">
+                <span class="detail-label">Illumination</span>
+                <span class="detail-value">98%</span>
+              </div>
+              <div class="moon-detail">
+                <span class="detail-label">Distance</span>
+                <span class="detail-value">384,400 km</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="phases-section">
+          <h3 class="section-title">Moon Phases This Month</h3>
+          <div class="phases-grid">
+            <div class="phase-card">
+              <span class="phase-label">New Moon</span>
+              <span class="phase-date">Oct 1</span>
+            </div>
+            <div class="phase-card">
+              <span class="phase-label">First Quarter</span>
+              <span class="phase-date">Oct 8</span>
+            </div>
+            <div class="phase-card">
+              <span class="phase-label">Full Moon</span>
+              <span class="phase-date">Oct 15</span>
+            </div>
+            <div class="phase-card">
+              <span class="phase-label">Last Quarter</span>
+              <span class="phase-date">Oct 22</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="uv-section">
+          <h3 class="section-title">UV Index Today</h3>
+          <div class="uv-card">
+            <div class="uv-display">
+              <div class="uv-value">6</div>
+              <div class="uv-label">High</div>
+            </div>
+            <div class="uv-info">
+              <p>Wear sunscreen and protective clothing when outdoors</p>
+              <p>Peak UV hours: 10 AM - 4 PM</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
